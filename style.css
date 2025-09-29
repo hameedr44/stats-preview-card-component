@@ -1,0 +1,70 @@
+/* Stats Preview Card */
+.stats-card {
+  background: hsl(244, 38%, 16%);
+  display: flex;
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 1000px;
+  width: 90%;
+  color: white;
+}
+
+.stats-text {
+  flex: 1;
+  padding: 60px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stats-text h1 {
+  font-size: 32px;
+  margin-bottom: 24px;
+  line-height: 1.3;
+}
+
+.stats-text h1 span {
+  color: hsl(277, 64%, 61%);
+}
+
+.stats-text p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  color: hsla(0, 0%, 100%, 0.75);
+}
+
+.stats-numbers {
+  display: flex;
+  gap: 60px;
+}
+
+.stats-numbers h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.stats-numbers span {
+  font-size: 12px;
+  color: hsla(0, 0%, 100%, 0.6);
+  letter-spacing: 2px;
+}
+
+.stats-image {
+  flex: 1;
+  position: relative;
+}
+
+.stats-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.stats-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: hsla(277, 64%, 61%, 0.6);
+}
